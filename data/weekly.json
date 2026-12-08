@@ -1,18 +1,17 @@
 {
-  "lastUpdated": "2026-12-08T09:22:22.716Z",
+  "lastUpdated": "2026-12-08T22:55:24.181Z",
   "weekStart": "2026-12-07",
   "weekEnd": "2026-12-13",
   "athletes": [
     {
       "id": 11884715,
       "name": "Ant MOSS",
-      "error": "Failed to fetch activities: 403 Forbidden",
       "weekly": {
         "cycling": {
-          "count": 0,
-          "distance_km": 0,
-          "time_hours": 0,
-          "elevation_m": 0
+          "count": 1,
+          "distance_km": 62.44,
+          "time_hours": 2.16,
+          "elevation_m": 962.5
         },
         "running": {
           "count": 0,
