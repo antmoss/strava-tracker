@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-26T04:08:45.924Z",
+  "lastUpdated": "2026-12-26T12:15:10.433Z",
   "weekStart": "2026-12-21",
   "weekEnd": "2026-12-27",
   "athletes": [
@@ -8,10 +8,10 @@
       "name": "Ant MOSS",
       "weekly": {
         "cycling": {
-          "count": 1,
-          "distance_km": 88.14,
-          "time_hours": 3.29,
-          "elevation_m": 1364
+          "count": 2,
+          "distance_km": 139.1,
+          "time_hours": 5.82,
+          "elevation_m": 2495
         },
         "running": {
           "count": 0,
